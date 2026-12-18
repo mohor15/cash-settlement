@@ -1,0 +1,418 @@
+{
+  "scenario_id": "demo-2026",
+  "seed": 2026,
+  "start_time": 480,
+  "end_time": 1080,
+  "currencies": [
+    {
+      "code": "USD",
+      "name": "US Dollar"
+    },
+    {
+      "code": "GBP",
+      "name": "British Pound"
+    },
+    {
+      "code": "INR",
+      "name": "Indian Rupee"
+    },
+    {
+      "code": "EUR",
+      "name": "Euro"
+    }
+  ],
+  "banks": [
+    {
+      "bank_id": "bank_a",
+      "name": "Bank A"
+    },
+    {
+      "bank_id": "bank_b",
+      "name": "Bank B"
+    },
+    {
+      "bank_id": "bank_c",
+      "name": "Bank C"
+    },
+    {
+      "bank_id": "bank_d",
+      "name": "Bank D"
+    },
+    {
+      "bank_id": "bank_e",
+      "name": "Bank E"
+    }
+  ],
+  "accounts": [
+    {
+      "account_id": "acc_a_usd",
+      "bank_id": "bank_a",
+      "currency": "USD",
+      "opening_balance": 0.0,
+      "min_threshold": 100000000.0,
+      "threshold_penalty_rate_bps": 50.0
+    },
+    {
+      "account_id": "acc_b_usd",
+      "bank_id": "bank_b",
+      "currency": "USD",
+      "opening_balance": 150000000.0,
+      "min_threshold": 50000000.0,
+      "threshold_penalty_rate_bps": 40.0
+    },
+    {
+      "account_id": "acc_c_gbp",
+      "bank_id": "bank_c",
+      "currency": "GBP",
+      "opening_balance": 80000000.0,
+      "min_threshold": 30000000.0,
+      "threshold_penalty_rate_bps": 45.0
+    },
+    {
+      "account_id": "acc_d_inr",
+      "bank_id": "bank_d",
+      "currency": "INR",
+      "opening_balance": 5000000000.0,
+      "min_threshold": 1000000000.0,
+      "threshold_penalty_rate_bps": 30.0
+    },
+    {
+      "account_id": "acc_e_eur",
+      "bank_id": "bank_e",
+      "currency": "EUR",
+      "opening_balance": 40000000.0,
+      "min_threshold": 15000000.0,
+      "threshold_penalty_rate_bps": 35.0
+    }
+  ],
+  "cash_flows": [
+    {
+      "flow_id": "cf1",
+      "account_id": "acc_a_usd",
+      "currency": "USD",
+      "amount": 200000000.0,
+      "time": 540,
+      "description": "Morning USD inflow"
+    },
+    {
+      "flow_id": "cf2",
+      "account_id": "acc_a_usd",
+      "currency": "USD",
+      "amount": 200000000.0,
+      "time": 840,
+      "description": "Afternoon USD inflow"
+    },
+    {
+      "flow_id": "cf3",
+      "account_id": "acc_a_usd",
+      "currency": "USD",
+      "amount": 150000000.0,
+      "time": 900,
+      "description": "Late USD inflow (excess cash window)"
+    },
+    {
+      "flow_id": "cf4",
+      "account_id": "acc_d_inr",
+      "currency": "INR",
+      "amount": 800000000.0,
+      "time": 600,
+      "description": "INR trade inflow"
+    },
+    {
+      "flow_id": "cf5",
+      "account_id": "acc_c_gbp",
+      "currency": "GBP",
+      "amount": -9238239.77,
+      "time": 700,
+      "description": "GBP outflow"
+    },
+    {
+      "flow_id": "cf6",
+      "account_id": "acc_e_eur",
+      "currency": "EUR",
+      "amount": -5002515.76,
+      "time": 750,
+      "description": "EUR outflow"
+    },
+    {
+      "flow_id": "cf7",
+      "account_id": "acc_b_usd",
+      "currency": "USD",
+      "amount": -60141872.55,
+      "time": 660,
+      "description": "Bank B USD outflow"
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "ob_usd_1",
+      "account_id": "acc_a_usd",
+      "currency": "USD",
+      "amount": 300000000.0,
+      "earliest_time": 540,
+      "deadline": 600,
+      "hard_cutoff": 600,
+      "priority": 1,
+      "flexible": true,
+      "depends_on": [],
+      "rail_cutoff": null
+    },
+    {
+      "obligation_id": "ob_usd_2",
+      "account_id": "acc_a_usd",
+      "currency": "USD",
+      "amount": 53600005.88,
+      "earliest_time": 630,
+      "deadline": 780,
+      "hard_cutoff": 1050,
+      "priority": 2,
+      "flexible": true,
+      "depends_on": [],
+      "rail_cutoff": null
+    },
+    {
+      "obligation_id": "ob_gbp_1",
+      "account_id": "acc_c_gbp",
+      "currency": "GBP",
+      "amount": 36821094.8,
+      "earliest_time": 600,
+      "deadline": 900,
+      "hard_cutoff": 990,
+      "priority": 3,
+      "flexible": true,
+      "depends_on": [],
+      "rail_cutoff": 840
+    },
+    {
+      "obligation_id": "ob_inr_1",
+      "account_id": "acc_d_inr",
+      "currency": "INR",
+      "amount": 1500000000.0,
+      "earliest_time": 900,
+      "deadline": 960,
+      "hard_cutoff": 960,
+      "priority": 2,
+      "flexible": true,
+      "depends_on": [],
+      "rail_cutoff": 945
+    },
+    {
+      "obligation_id": "ob_eur_1",
+      "account_id": "acc_e_eur",
+      "currency": "EUR",
+      "amount": 18893138.23,
+      "earliest_time": 700,
+      "deadline": 1000,
+      "hard_cutoff": 1020,
+      "priority": 3,
+      "flexible": true,
+      "depends_on": [
+        "ob_usd_2"
+      ],
+      "rail_cutoff": null
+    }
+  ],
+  "borrowing_facilities": [
+    {
+      "facility_id": "bf_a",
+      "bank_id": "bank_a",
+      "currency": "USD",
+      "rate_bps": 2.2,
+      "max_amount": 150000000.0,
+      "min_amount": 0.0,
+      "available": true,
+      "processing_delay_minutes": 15,
+      "max_intraday_draw": null
+    },
+    {
+      "facility_id": "bf_b",
+      "bank_id": "bank_b",
+      "currency": "USD",
+      "rate_bps": 3.0,
+      "max_amount": 200000000.0,
+      "min_amount": 0.0,
+      "available": true,
+      "processing_delay_minutes": 15,
+      "max_intraday_draw": 150000000.0
+    },
+    {
+      "facility_id": "bf_c",
+      "bank_id": "bank_c",
+      "currency": "GBP",
+      "rate_bps": 2.6,
+      "max_amount": 100000000.0,
+      "min_amount": 0.0,
+      "available": true,
+      "processing_delay_minutes": 15,
+      "max_intraday_draw": null
+    },
+    {
+      "facility_id": "bf_d",
+      "bank_id": "bank_d",
+      "currency": "INR",
+      "rate_bps": 1.8,
+      "max_amount": 2000000000.0,
+      "min_amount": 0.0,
+      "available": true,
+      "processing_delay_minutes": 15,
+      "max_intraday_draw": null
+    },
+    {
+      "facility_id": "bf_e",
+      "bank_id": "bank_e",
+      "currency": "EUR",
+      "rate_bps": 2.4,
+      "max_amount": 80000000.0,
+      "min_amount": 0.0,
+      "available": true,
+      "processing_delay_minutes": 15,
+      "max_intraday_draw": null
+    }
+  ],
+  "lending_facilities": [
+    {
+      "facility_id": "lf_a",
+      "bank_id": "bank_a",
+      "currency": "USD",
+      "rate_bps": 1.5,
+      "max_amount": 150000000.0,
+      "min_amount": 0.0,
+      "available": true
+    },
+    {
+      "facility_id": "lf_b",
+      "bank_id": "bank_b",
+      "currency": "USD",
+      "rate_bps": 2.0,
+      "max_amount": 150000000.0,
+      "min_amount": 0.0,
+      "available": true
+    },
+    {
+      "facility_id": "lf_c",
+      "bank_id": "bank_c",
+      "currency": "GBP",
+      "rate_bps": 1.2,
+      "max_amount": 80000000.0,
+      "min_amount": 0.0,
+      "available": true
+    },
+    {
+      "facility_id": "lf_d",
+      "bank_id": "bank_d",
+      "currency": "INR",
+      "rate_bps": 1.0,
+      "max_amount": 2000000000.0,
+      "min_amount": 0.0,
+      "available": true
+    },
+    {
+      "facility_id": "lf_e",
+      "bank_id": "bank_e",
+      "currency": "EUR",
+      "rate_bps": 1.7,
+      "max_amount": 80000000.0,
+      "min_amount": 0.0,
+      "available": true
+    }
+  ],
+  "transfer_rules": [
+    {
+      "rule_id": "tr_ab_usd",
+      "source_account_id": "acc_a_usd",
+      "dest_account_id": "acc_b_usd",
+      "cost_flat": 2000.0,
+      "cost_bps": 0.3,
+      "available": true
+    },
+    {
+      "rule_id": "tr_ba_usd",
+      "source_account_id": "acc_b_usd",
+      "dest_account_id": "acc_a_usd",
+      "cost_flat": 2000.0,
+      "cost_bps": 0.3,
+      "available": true
+    }
+  ],
+  "fx_rates": [
+    {
+      "currency_from": "USD",
+      "currency_to": "GBP",
+      "rate": 0.79,
+      "cost_bps": 6.0,
+      "settlement_delay_minutes": 30,
+      "max_notional": 100000000.0
+    },
+    {
+      "currency_from": "GBP",
+      "currency_to": "USD",
+      "rate": 1.27,
+      "cost_bps": 6.0,
+      "settlement_delay_minutes": 30,
+      "max_notional": null
+    },
+    {
+      "currency_from": "USD",
+      "currency_to": "INR",
+      "rate": 83.0,
+      "cost_bps": 5.0,
+      "settlement_delay_minutes": 30,
+      "max_notional": 100000000.0
+    },
+    {
+      "currency_from": "INR",
+      "currency_to": "USD",
+      "rate": 0.012,
+      "cost_bps": 5.0,
+      "settlement_delay_minutes": 30,
+      "max_notional": null
+    },
+    {
+      "currency_from": "USD",
+      "currency_to": "EUR",
+      "rate": 0.92,
+      "cost_bps": 7.0,
+      "settlement_delay_minutes": 30,
+      "max_notional": 100000000.0
+    },
+    {
+      "currency_from": "EUR",
+      "currency_to": "USD",
+      "rate": 1.09,
+      "cost_bps": 7.0,
+      "settlement_delay_minutes": 30,
+      "max_notional": null
+    }
+  ],
+  "cutoff_rules": [
+    {
+      "currency": "USD",
+      "cutoff_time": 1050
+    },
+    {
+      "currency": "GBP",
+      "cutoff_time": 990
+    },
+    {
+      "currency": "INR",
+      "cutoff_time": 960
+    },
+    {
+      "currency": "EUR",
+      "cutoff_time": 1020
+    }
+  ],
+  "counterparty_limits": [
+    {
+      "bank_id": "bank_b",
+      "max_exposure": 180000000.0
+    }
+  ],
+  "realism": {
+    "enable_processing_delays": true,
+    "enable_payment_rail_cutoffs": true,
+    "enable_borrow_draw_limits": true,
+    "enable_counterparty_limits": true,
+    "enable_fx_notional_limits": true
+  }
+}

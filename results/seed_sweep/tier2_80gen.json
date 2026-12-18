@@ -1,0 +1,478 @@
+[
+  {
+    "seed": 7,
+    "is_affected_seed": true,
+    "generations": 80,
+    "best_fitness": 57602.392943529994,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 205312.1464539129,
+    "wall_clock_seconds": 96.1565113067627,
+    "final_balance_by_account": {
+      "acc_a_usd": 106971951.69914287,
+      "acc_b_usd": 55246402.2740366,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 1002801293.7330551,
+      "acc_e_eur": 15566175.546904523
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 41062429.29078258,
+        "breach_tick_count": 4,
+        "first_breach_time": 600,
+        "last_breach_time": 780,
+        "mechanism_check": {
+          "account_id": "acc_a_usd",
+          "drain_action_count": 3,
+          "has_later_obligation_on_account": true,
+          "mechanism_detected": true,
+          "lend_gap_checks": [
+            {
+              "time": 1005,
+              "amount": 94925783.53876299,
+              "need_time": null,
+              "gap": 0.0
+            },
+            {
+              "time": 1005,
+              "amount": 150000000.0,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      }
+    ],
+    "best_fitness_gen40": -3174349.189840325,
+    "best_fitness_gen80": 57602.392943529994,
+    "last_improvement_generation": 74,
+    "generations_since_last_improvement": 6,
+    "plateaued": false,
+    "tier1_best_fitness": -3174349.189840325,
+    "tier1_threshold_penalties": 1400787.0047633694,
+    "tier1_inr_shortfall": 75613784.85841751,
+    "tier2_inr_shortfall": null,
+    "inr_breach_change": "disappeared",
+    "gen40_matches_tier1_exactly": true
+  },
+  {
+    "seed": 55,
+    "is_affected_seed": true,
+    "generations": 80,
+    "best_fitness": -1136716.4634645195,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 898953.3831010957,
+    "wall_clock_seconds": 116.69627571105957,
+    "final_balance_by_account": {
+      "acc_a_usd": 100190147.59762917,
+      "acc_b_usd": 89858127.45,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 998704245.3252211,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 175125959.79101497,
+        "breach_tick_count": 4,
+        "first_breach_time": 480,
+        "last_breach_time": 780,
+        "mechanism_check": {
+          "account_id": "acc_a_usd",
+          "drain_action_count": 2,
+          "has_later_obligation_on_account": false,
+          "mechanism_detected": false,
+          "lend_gap_checks": [
+            {
+              "time": 930,
+              "amount": 140848336.5734281,
+              "need_time": null,
+              "gap": 0.0
+            },
+            {
+              "time": 1050,
+              "amount": 124515583.50247438,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "account_id": "acc_d_inr",
+        "currency": "INR",
+        "total_shortfall": 7774528.04867363,
+        "breach_tick_count": 6,
+        "first_breach_time": 960,
+        "last_breach_time": 1080,
+        "mechanism_check": {
+          "account_id": "acc_d_inr",
+          "drain_action_count": 2,
+          "has_later_obligation_on_account": true,
+          "mechanism_detected": true,
+          "lend_gap_checks": [
+            {
+              "time": 630,
+              "amount": 1952811905.0105693,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      }
+    ],
+    "best_fitness_gen40": -1189375.2470642447,
+    "best_fitness_gen80": -1136716.4634645195,
+    "last_improvement_generation": 76,
+    "generations_since_last_improvement": 4,
+    "plateaued": false,
+    "tier1_best_fitness": -1189375.2470642447,
+    "tier1_threshold_penalties": 954882.7351484948,
+    "tier1_inr_shortfall": 13053914.608406067,
+    "tier2_inr_shortfall": 7774528.04867363,
+    "inr_breach_change": "decreased",
+    "gen40_matches_tier1_exactly": true
+  },
+  {
+    "seed": 89,
+    "is_affected_seed": true,
+    "generations": 80,
+    "best_fitness": -27172.264149166993,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 466190.3880025246,
+    "wall_clock_seconds": 112.9225606918335,
+    "final_balance_by_account": {
+      "acc_a_usd": 104279240.7428686,
+      "acc_b_usd": 50677443.911458045,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 999667303.8729181,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 91441518.51426281,
+        "breach_tick_count": 2,
+        "first_breach_time": 755,
+        "last_breach_time": 780,
+        "mechanism_check": {
+          "account_id": "acc_a_usd",
+          "drain_action_count": 2,
+          "has_later_obligation_on_account": true,
+          "mechanism_detected": true,
+          "lend_gap_checks": [
+            {
+              "time": 900,
+              "amount": 150000000.0,
+              "need_time": null,
+              "gap": 0.0
+            },
+            {
+              "time": 960,
+              "amount": 150000000.0,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "account_id": "acc_d_inr",
+        "currency": "INR",
+        "total_shortfall": 2994265.1437368393,
+        "breach_tick_count": 9,
+        "first_breach_time": 958,
+        "last_breach_time": 1080,
+        "mechanism_check": {
+          "account_id": "acc_d_inr",
+          "drain_action_count": 3,
+          "has_later_obligation_on_account": true,
+          "mechanism_detected": true,
+          "lend_gap_checks": [
+            {
+              "time": 840,
+              "amount": 1476958001.2622676,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      }
+    ],
+    "best_fitness_gen40": -1403899.5250332113,
+    "best_fitness_gen80": -27172.264149166993,
+    "last_improvement_generation": 80,
+    "generations_since_last_improvement": 0,
+    "plateaued": false,
+    "tier1_best_fitness": -1403899.5250332113,
+    "tier1_threshold_penalties": 280456.1430793655,
+    "tier1_inr_shortfall": 49360576.67636871,
+    "tier2_inr_shortfall": 2994265.1437368393,
+    "inr_breach_change": "decreased",
+    "gen40_matches_tier1_exactly": true
+  },
+  {
+    "seed": 144,
+    "is_affected_seed": true,
+    "generations": 80,
+    "best_fitness": -2094798.4608447403,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 1841889.2033518318,
+    "wall_clock_seconds": 112.67143201828003,
+    "final_balance_by_account": {
+      "acc_a_usd": 100152887.78419054,
+      "acc_b_usd": 89858127.45,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 999567324.6652901,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 366820209.4654109,
+        "breach_tick_count": 8,
+        "first_breach_time": 480,
+        "last_breach_time": 780,
+        "mechanism_check": {
+          "account_id": "acc_a_usd",
+          "drain_action_count": 1,
+          "has_later_obligation_on_account": false,
+          "mechanism_detected": false,
+          "lend_gap_checks": [
+            {
+              "time": 1050,
+              "amount": 140372772.69712365,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "account_id": "acc_d_inr",
+        "currency": "INR",
+        "total_shortfall": 2596052.0082592964,
+        "breach_tick_count": 6,
+        "first_breach_time": 960,
+        "last_breach_time": 1080,
+        "mechanism_check": {
+          "account_id": "acc_d_inr",
+          "drain_action_count": 2,
+          "has_later_obligation_on_account": false,
+          "mechanism_detected": false,
+          "lend_gap_checks": [
+            {
+              "time": 960,
+              "amount": 1850458453.1968467,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      }
+    ],
+    "best_fitness_gen40": -2297996.4281873945,
+    "best_fitness_gen80": -2094798.4608447403,
+    "last_improvement_generation": 74,
+    "generations_since_last_improvement": 6,
+    "plateaued": false,
+    "tier1_best_fitness": -2297996.4281873945,
+    "tier1_threshold_penalties": 1856076.5266858297,
+    "tier1_inr_shortfall": 5132018.985594749,
+    "tier2_inr_shortfall": 2596052.0082592964,
+    "inr_breach_change": "decreased",
+    "gen40_matches_tier1_exactly": true
+  },
+  {
+    "seed": 3,
+    "is_affected_seed": false,
+    "generations": 80,
+    "best_fitness": 418694.2326112629,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 34350.72521885884,
+    "wall_clock_seconds": 181.3792746067047,
+    "final_balance_by_account": {
+      "acc_a_usd": 99961468.33647221,
+      "acc_b_usd": 52269973.89753065,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 998382599.591258,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 77063.32705557346,
+        "breach_tick_count": 2,
+        "first_breach_time": 1050,
+        "last_breach_time": 1080,
+        "mechanism_check": {
+          "account_id": "acc_a_usd",
+          "drain_action_count": 2,
+          "has_later_obligation_on_account": true,
+          "mechanism_detected": true,
+          "lend_gap_checks": [
+            {
+              "time": 885,
+              "amount": 129450374.97970551,
+              "need_time": null,
+              "gap": 0.0
+            },
+            {
+              "time": 990,
+              "amount": 53305593.390415214,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "account_id": "acc_d_inr",
+        "currency": "INR",
+        "total_shortfall": 11321802.861193657,
+        "breach_tick_count": 7,
+        "first_breach_time": 959,
+        "last_breach_time": 1080,
+        "mechanism_check": {
+          "account_id": "acc_d_inr",
+          "drain_action_count": 3,
+          "has_later_obligation_on_account": true,
+          "mechanism_detected": true,
+          "lend_gap_checks": [
+            {
+              "time": 555,
+              "amount": 1443479122.1485772,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      }
+    ],
+    "best_fitness_gen40": -3200437.1612821394,
+    "best_fitness_gen80": 418694.2326112629,
+    "last_improvement_generation": 76,
+    "generations_since_last_improvement": 4,
+    "plateaued": false,
+    "tier1_best_fitness": -3200437.1612821394,
+    "tier1_threshold_penalties": 137518.1509876969,
+    "tier1_inr_shortfall": null,
+    "tier2_inr_shortfall": 11321802.861193657,
+    "inr_breach_change": "appeared",
+    "gen40_matches_tier1_exactly": true
+  },
+  {
+    "seed": 13,
+    "is_affected_seed": false,
+    "generations": 80,
+    "best_fitness": -589542.1456482474,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 179093.81994238918,
+    "wall_clock_seconds": 185.54398679733276,
+    "final_balance_by_account": {
+      "acc_a_usd": 100086819.59279108,
+      "acc_b_usd": 89858127.45,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 1000058456.9562478,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 35818763.98847783,
+        "breach_tick_count": 2,
+        "first_breach_time": 549,
+        "last_breach_time": 780,
+        "mechanism_check": {
+          "account_id": "acc_a_usd",
+          "drain_action_count": 1,
+          "has_later_obligation_on_account": true,
+          "mechanism_detected": false,
+          "lend_gap_checks": [
+            {
+              "time": 960,
+              "amount": 134666534.5501723,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      }
+    ],
+    "best_fitness_gen40": -826400.6340551601,
+    "best_fitness_gen80": -589542.1456482474,
+    "last_improvement_generation": 76,
+    "generations_since_last_improvement": 4,
+    "plateaued": false,
+    "tier1_best_fitness": -826400.6340551601,
+    "tier1_threshold_penalties": 363093.5822906333,
+    "tier1_inr_shortfall": null,
+    "tier2_inr_shortfall": null,
+    "inr_breach_change": "none_in_either",
+    "gen40_matches_tier1_exactly": true
+  },
+  {
+    "seed": 21,
+    "is_affected_seed": false,
+    "generations": 80,
+    "best_fitness": -611297.5814018622,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 178505.60400116234,
+    "wall_clock_seconds": 185.8942084312439,
+    "final_balance_by_account": {
+      "acc_a_usd": 100296391.56946963,
+      "acc_b_usd": 97525739.47455285,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 1000251752.314662,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 35701120.80023247,
+        "breach_tick_count": 2,
+        "first_breach_time": 758,
+        "last_breach_time": 780,
+        "mechanism_check": {
+          "account_id": "acc_a_usd",
+          "drain_action_count": 1,
+          "has_later_obligation_on_account": true,
+          "mechanism_detected": false,
+          "lend_gap_checks": [
+            {
+              "time": 885,
+              "amount": 142588856.4175372,
+              "need_time": null,
+              "gap": 0.0
+            }
+          ]
+        }
+      }
+    ],
+    "best_fitness_gen40": -724218.1892888024,
+    "best_fitness_gen80": -611297.5814018622,
+    "last_improvement_generation": 80,
+    "generations_since_last_improvement": 0,
+    "plateaued": false,
+    "tier1_best_fitness": -724218.1892888024,
+    "tier1_threshold_penalties": 215308.75064153588,
+    "tier1_inr_shortfall": null,
+    "tier2_inr_shortfall": null,
+    "inr_breach_change": "none_in_either",
+    "gen40_matches_tier1_exactly": true
+  }
+]

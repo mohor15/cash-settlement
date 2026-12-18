@@ -1,0 +1,347 @@
+[
+  {
+    "seed": 42,
+    "pre_fix_best_fitness": -761056.2688961126,
+    "post_fix_best_fitness": -582522.6571646759,
+    "fitness_delta": 178533.6117314367,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "settlement_obligations_met": 5,
+    "total_obligations": 5,
+    "threshold_penalties": 694182.8264145548,
+    "pre_fix_threshold_penalties": 1195868.0615339756,
+    "inr_breach_shortfall": null,
+    "pre_fix_inr_breach_shortfall": null,
+    "cumulative_mechanism_breach_count": 0,
+    "total_breach_count": 1,
+    "non_mechanism_breach_accounts": [
+      "acc_a_usd"
+    ],
+    "total_lending_income": 196734.1407411708,
+    "cash_utilization": 0.9864161100414987,
+    "number_of_rejected_actions": 1,
+    "binding_cumulative_constraints": 6,
+    "headroom_consumed_fraction_units": 3.2451448709280912,
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 138836565.28291097,
+        "breach_tick_count": 4,
+        "first_breach_time": 480,
+        "last_breach_time": 837
+      }
+    ]
+  },
+  {
+    "seed": 1,
+    "pre_fix_best_fitness": -2112061.881659797,
+    "post_fix_best_fitness": -3612573.391790076,
+    "fitness_delta": -1500511.5101302792,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "settlement_obligations_met": 5,
+    "total_obligations": 5,
+    "threshold_penalties": 0,
+    "pre_fix_threshold_penalties": 659694.4075246216,
+    "inr_breach_shortfall": null,
+    "pre_fix_inr_breach_shortfall": null,
+    "cumulative_mechanism_breach_count": 0,
+    "total_breach_count": 0,
+    "non_mechanism_breach_accounts": [],
+    "total_lending_income": 200297.21541268507,
+    "cash_utilization": 0.9019639414145514,
+    "number_of_rejected_actions": 0,
+    "binding_cumulative_constraints": 4,
+    "headroom_consumed_fraction_units": 1.3998078095013606,
+    "threshold_breaches": []
+  },
+  {
+    "seed": 2,
+    "pre_fix_best_fitness": -8136461.455610044,
+    "post_fix_best_fitness": -7511286.440183744,
+    "fitness_delta": 625175.0154263005,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "settlement_obligations_met": 5,
+    "total_obligations": 5,
+    "threshold_penalties": 1632165.6166862373,
+    "pre_fix_threshold_penalties": 3095132.3692397955,
+    "inr_breach_shortfall": null,
+    "pre_fix_inr_breach_shortfall": null,
+    "cumulative_mechanism_breach_count": 0,
+    "total_breach_count": 2,
+    "non_mechanism_breach_accounts": [
+      "acc_a_usd",
+      "acc_b_usd"
+    ],
+    "total_lending_income": 171619.0256096448,
+    "cash_utilization": 0.8425844159552268,
+    "number_of_rejected_actions": 0,
+    "binding_cumulative_constraints": 6,
+    "headroom_consumed_fraction_units": 2.926867336520444,
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 326392895.9230515,
+        "breach_tick_count": 5,
+        "first_breach_time": 480,
+        "last_breach_time": 780
+      },
+      {
+        "account_id": "acc_b_usd",
+        "currency": "USD",
+        "total_shortfall": 50284.267745286226,
+        "breach_tick_count": 9,
+        "first_breach_time": 660,
+        "last_breach_time": 853
+      }
+    ]
+  },
+  {
+    "seed": 3,
+    "pre_fix_best_fitness": -3200437.1612821394,
+    "post_fix_best_fitness": -4898916.834878682,
+    "fitness_delta": -1698479.6735965428,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "settlement_obligations_met": 5,
+    "total_obligations": 5,
+    "threshold_penalties": 0,
+    "pre_fix_threshold_penalties": 137518.1509876969,
+    "inr_breach_shortfall": null,
+    "pre_fix_inr_breach_shortfall": null,
+    "cumulative_mechanism_breach_count": 0,
+    "total_breach_count": 0,
+    "non_mechanism_breach_accounts": [],
+    "total_lending_income": 239541.1452132101,
+    "cash_utilization": 0.8895445592928479,
+    "number_of_rejected_actions": 0,
+    "binding_cumulative_constraints": 4,
+    "headroom_consumed_fraction_units": 1.0337515139795177,
+    "threshold_breaches": []
+  },
+  {
+    "seed": 7,
+    "pre_fix_best_fitness": -3174349.189840325,
+    "post_fix_best_fitness": -1558673.4336188557,
+    "fitness_delta": 1615675.7562214695,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "settlement_obligations_met": 5,
+    "total_obligations": 5,
+    "threshold_penalties": 800187.0532510723,
+    "pre_fix_threshold_penalties": 1400787.0047633694,
+    "inr_breach_shortfall": null,
+    "pre_fix_inr_breach_shortfall": 75613784.85841751,
+    "cumulative_mechanism_breach_count": 0,
+    "total_breach_count": 2,
+    "non_mechanism_breach_accounts": [
+      "acc_a_usd",
+      "acc_b_usd"
+    ],
+    "total_lending_income": 213667.30101750873,
+    "cash_utilization": 0.967113560363236,
+    "number_of_rejected_actions": 0,
+    "binding_cumulative_constraints": 1,
+    "headroom_consumed_fraction_units": 0.8671395751666667,
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 159991391.93915594,
+        "breach_tick_count": 8,
+        "first_breach_time": 571,
+        "last_breach_time": 780
+      },
+      {
+        "account_id": "acc_b_usd",
+        "currency": "USD",
+        "total_shortfall": 57523.388822972775,
+        "breach_tick_count": 18,
+        "first_breach_time": 660,
+        "last_breach_time": 1080
+      }
+    ]
+  },
+  {
+    "seed": 13,
+    "pre_fix_best_fitness": -826400.6340551601,
+    "post_fix_best_fitness": -5303990.304052929,
+    "fitness_delta": -4477589.669997769,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "settlement_obligations_met": 5,
+    "total_obligations": 5,
+    "threshold_penalties": 653497.0156314245,
+    "pre_fix_threshold_penalties": 363093.5822906333,
+    "inr_breach_shortfall": null,
+    "pre_fix_inr_breach_shortfall": null,
+    "cumulative_mechanism_breach_count": 0,
+    "total_breach_count": 1,
+    "non_mechanism_breach_accounts": [
+      "acc_a_usd"
+    ],
+    "total_lending_income": 214394.10130668533,
+    "cash_utilization": 0.8875734569362358,
+    "number_of_rejected_actions": 0,
+    "binding_cumulative_constraints": 3,
+    "headroom_consumed_fraction_units": 0.7921947137604867,
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 130699403.1262849,
+        "breach_tick_count": 2,
+        "first_breach_time": 764,
+        "last_breach_time": 780
+      }
+    ]
+  },
+  {
+    "seed": 21,
+    "pre_fix_best_fitness": -724218.1892888024,
+    "post_fix_best_fitness": -2021192.5136678712,
+    "fitness_delta": -1296974.3243790688,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "settlement_obligations_met": 5,
+    "total_obligations": 5,
+    "threshold_penalties": 1098186.312117296,
+    "pre_fix_threshold_penalties": 215308.75064153588,
+    "inr_breach_shortfall": null,
+    "pre_fix_inr_breach_shortfall": null,
+    "cumulative_mechanism_breach_count": 0,
+    "total_breach_count": 1,
+    "non_mechanism_breach_accounts": [
+      "acc_a_usd"
+    ],
+    "total_lending_income": 185189.10023097348,
+    "cash_utilization": 0.9593692885775301,
+    "number_of_rejected_actions": 0,
+    "binding_cumulative_constraints": 3,
+    "headroom_consumed_fraction_units": 0.4197416051824191,
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 219637262.42345917,
+        "breach_tick_count": 6,
+        "first_breach_time": 580,
+        "last_breach_time": 700
+      }
+    ]
+  },
+  {
+    "seed": 55,
+    "pre_fix_best_fitness": -1189375.2470642447,
+    "post_fix_best_fitness": -1525965.1712663549,
+    "fitness_delta": -336589.92420211015,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "settlement_obligations_met": 5,
+    "total_obligations": 5,
+    "threshold_penalties": 1134568.813154605,
+    "pre_fix_threshold_penalties": 954882.7351484948,
+    "inr_breach_shortfall": null,
+    "pre_fix_inr_breach_shortfall": 13053914.608406067,
+    "cumulative_mechanism_breach_count": 0,
+    "total_breach_count": 2,
+    "non_mechanism_breach_accounts": [
+      "acc_a_usd",
+      "acc_b_usd"
+    ],
+    "total_lending_income": 176947.84671492752,
+    "cash_utilization": 0.9715331771682715,
+    "number_of_rejected_actions": 0,
+    "binding_cumulative_constraints": 4,
+    "headroom_consumed_fraction_units": 1.3045153761477737,
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 226893309.87045056,
+        "breach_tick_count": 10,
+        "first_breach_time": 480,
+        "last_breach_time": 780
+      },
+      {
+        "account_id": "acc_b_usd",
+        "currency": "USD",
+        "total_shortfall": 25565.9505879879,
+        "breach_tick_count": 8,
+        "first_breach_time": 660,
+        "last_breach_time": 855
+      }
+    ]
+  },
+  {
+    "seed": 89,
+    "pre_fix_best_fitness": -1403899.5250332113,
+    "post_fix_best_fitness": -3522366.756132428,
+    "fitness_delta": -2118467.2310992167,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "settlement_obligations_met": 5,
+    "total_obligations": 5,
+    "threshold_penalties": 230.09355529189116,
+    "pre_fix_threshold_penalties": 280456.1430793655,
+    "inr_breach_shortfall": null,
+    "pre_fix_inr_breach_shortfall": 49360576.67636871,
+    "cumulative_mechanism_breach_count": 0,
+    "total_breach_count": 1,
+    "non_mechanism_breach_accounts": [
+      "acc_b_usd"
+    ],
+    "total_lending_income": 203821.24451587698,
+    "cash_utilization": 0.9040499089217032,
+    "number_of_rejected_actions": 1,
+    "binding_cumulative_constraints": 3,
+    "headroom_consumed_fraction_units": 0.9248721945143861,
+    "threshold_breaches": [
+      {
+        "account_id": "acc_b_usd",
+        "currency": "USD",
+        "total_shortfall": 57523.388822972775,
+        "breach_tick_count": 18,
+        "first_breach_time": 660,
+        "last_breach_time": 1080
+      }
+    ]
+  },
+  {
+    "seed": 144,
+    "pre_fix_best_fitness": -2297996.4281873945,
+    "post_fix_best_fitness": -3155385.403179801,
+    "fitness_delta": -857388.9749924066,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "settlement_obligations_met": 5,
+    "total_obligations": 5,
+    "threshold_penalties": 1768697.1281839556,
+    "pre_fix_threshold_penalties": 1856076.5266858297,
+    "inr_breach_shortfall": null,
+    "pre_fix_inr_breach_shortfall": 5132018.985594749,
+    "cumulative_mechanism_breach_count": 0,
+    "total_breach_count": 1,
+    "non_mechanism_breach_accounts": [
+      "acc_a_usd"
+    ],
+    "total_lending_income": 220190.4413338486,
+    "cash_utilization": 0.9513400183163239,
+    "number_of_rejected_actions": 0,
+    "binding_cumulative_constraints": 2,
+    "headroom_consumed_fraction_units": 0.2570343252437026,
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 353739425.6367911,
+        "breach_tick_count": 11,
+        "first_breach_time": 565,
+        "last_breach_time": 1080
+      }
+    ]
+  }
+]

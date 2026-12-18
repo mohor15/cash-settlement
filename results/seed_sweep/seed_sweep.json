@@ -1,0 +1,689 @@
+[
+  {
+    "seed": 42,
+    "generations": 40,
+    "is_existing_baseline": true,
+    "best_fitness": -761056.2688961126,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 1195868.0615339756,
+    "total_lending_income": 220714.8583942123,
+    "total_borrowing_cost": 59584.682240743205,
+    "fx_cost": 8791.823991063031,
+    "transfer_cost": 0,
+    "idle_cash": 10745105.219005283,
+    "cash_utilization": 0.9947510897111254,
+    "liquidity_ratio": 1.0597769181027885,
+    "settlement_obligations_met": 5,
+    "number_of_rejected_actions": 0,
+    "wall_clock_seconds": null,
+    "final_balance_by_account": null,
+    "threshold_breaches": [],
+    "best_fitness_gen30": -3365773.0028254823,
+    "best_fitness_gen40": -761056.2688961126,
+    "improvement_gen30_to_40": 2604716.7339293696,
+    "generations_since_last_improvement": 1,
+    "notes": "Existing baseline (seed 42), not rerun. Per-account final balances, structured threshold-breach detail, and wall-clock time were not persisted in structured form by the original run -- see results/report.md (Bank Balance Summary / Event Log) for the equivalent text-format detail."
+  },
+  {
+    "seed": 1,
+    "generations": 40,
+    "is_existing_baseline": false,
+    "best_fitness": -2112061.881659797,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 659694.4075246216,
+    "total_lending_income": 190009.49322772343,
+    "total_borrowing_cost": 56283.48121080003,
+    "fx_cost": 9000.0,
+    "transfer_cost": 2934.49477056636,
+    "idle_cash": 102403925.70341052,
+    "cash_utilization": 0.9478390453733558,
+    "liquidity_ratio": 1.2212407105593626,
+    "settlement_obligations_met": 5,
+    "number_of_rejected_actions": 0,
+    "wall_clock_seconds": 63.387165784835815,
+    "final_balance_by_account": {
+      "acc_a_usd": 170940453.19363752,
+      "acc_b_usd": 58705367.269684106,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 1017713093.8000889,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 131938881.5049243,
+        "breach_tick_count": 5,
+        "first_breach_time": 480,
+        "last_breach_time": 780,
+        "draining_actions": [
+          {
+            "action_type": "LEND",
+            "time": 900,
+            "amount": 78538684.05154863,
+            "dest_account_id": null,
+            "facility_id": "lf_a"
+          },
+          {
+            "action_type": "REPAY",
+            "time": 930,
+            "amount": 183673286.59635934,
+            "dest_account_id": null,
+            "facility_id": "bf_b"
+          }
+        ]
+      }
+    ],
+    "best_fitness_gen30": -3614432.0433373568,
+    "best_fitness_gen40": -2112061.881659797,
+    "improvement_gen30_to_40": 1502370.1616775598,
+    "generations_since_last_improvement": 1,
+    "notes": null
+  },
+  {
+    "seed": 2,
+    "generations": 40,
+    "is_existing_baseline": false,
+    "best_fitness": -8136461.455610044,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 3095132.3692397955,
+    "total_lending_income": 11494.321892148042,
+    "total_borrowing_cost": 33000.0,
+    "fx_cost": 19793.402319497654,
+    "transfer_cost": 7784.860392492713,
+    "idle_cash": 255333160.18902013,
+    "cash_utilization": 0.23083611645999105,
+    "liquidity_ratio": 1.8986010406504765,
+    "settlement_obligations_met": 5,
+    "number_of_rejected_actions": 1,
+    "wall_clock_seconds": 72.3561749458313,
+    "final_balance_by_account": {
+      "acc_a_usd": 169684369.84706035,
+      "acc_b_usd": 229504165.48490274,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 1001099613.417057,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 494354129.39953053,
+        "breach_tick_count": 9,
+        "first_breach_time": 480,
+        "last_breach_time": 780,
+        "draining_actions": [
+          {
+            "action_type": "TRANSFER",
+            "time": 945,
+            "amount": 192828679.7497571,
+            "dest_account_id": "acc_b_usd",
+            "facility_id": null
+          }
+        ]
+      },
+      {
+        "account_id": "acc_b_usd",
+        "currency": "USD",
+        "total_shortfall": 155840430.56053555,
+        "breach_tick_count": 8,
+        "first_breach_time": 660,
+        "last_breach_time": 938,
+        "draining_actions": [
+          {
+            "action_type": "LEND",
+            "time": 660,
+            "amount": 76628812.61432028,
+            "dest_account_id": null,
+            "facility_id": "lf_a"
+          }
+        ]
+      }
+    ],
+    "best_fitness_gen30": -64382131.160782106,
+    "best_fitness_gen40": -8136461.455610044,
+    "improvement_gen30_to_40": 56245669.70517206,
+    "generations_since_last_improvement": 0,
+    "notes": null
+  },
+  {
+    "seed": 3,
+    "generations": 40,
+    "is_existing_baseline": false,
+    "best_fitness": -3200437.1612821394,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 137518.1509876969,
+    "total_lending_income": 163765.46846181355,
+    "total_borrowing_cost": 61327.20604992783,
+    "fx_cost": 11133.935892255317,
+    "transfer_cost": 0,
+    "idle_cash": 180142215.8035794,
+    "cash_utilization": 0.8972419585150302,
+    "liquidity_ratio": 1.4693495675045274,
+    "settlement_obligations_met": 5,
+    "number_of_rejected_actions": 0,
+    "wall_clock_seconds": 85.72116708755493,
+    "final_balance_by_account": {
+      "acc_a_usd": 234374181.10471004,
+      "acc_b_usd": 89858127.45,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 1000864895.8088694,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 27503630.197539374,
+        "breach_tick_count": 5,
+        "first_breach_time": 480,
+        "last_breach_time": 820,
+        "draining_actions": [
+          {
+            "action_type": "REPAY",
+            "time": 885,
+            "amount": 81880777.4476403,
+            "dest_account_id": null,
+            "facility_id": "bf_a"
+          },
+          {
+            "action_type": "LEND",
+            "time": 930,
+            "amount": 129450374.97970551,
+            "dest_account_id": null,
+            "facility_id": "lf_a"
+          }
+        ]
+      }
+    ],
+    "best_fitness_gen30": -4831081.785779633,
+    "best_fitness_gen40": -3200437.1612821394,
+    "improvement_gen30_to_40": 1630644.6244974933,
+    "generations_since_last_improvement": 0,
+    "notes": null
+  },
+  {
+    "seed": 7,
+    "generations": 40,
+    "is_existing_baseline": false,
+    "best_fitness": -3174349.189840325,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 1400787.0047633694,
+    "total_lending_income": 235759.46318014833,
+    "total_borrowing_cost": 33000.0,
+    "fx_cost": 56585.77049139123,
+    "transfer_cost": 2982.128556752495,
+    "idle_cash": 119540265.65250856,
+    "cash_utilization": 0.9481031276824231,
+    "liquidity_ratio": 1.3618644279269543,
+    "settlement_obligations_met": 5,
+    "number_of_rejected_actions": 0,
+    "wall_clock_seconds": 77.08418321609497,
+    "final_balance_by_account": {
+      "acc_a_usd": 200393425.2136243,
+      "acc_b_usd": 57117526.763026744,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 992438621.5141582,
+      "acc_e_eur": 23088648.24585751
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 234789130.03762335,
+        "breach_tick_count": 6,
+        "first_breach_time": 564,
+        "last_breach_time": 780,
+        "draining_actions": [
+          {
+            "action_type": "FX_CONVERT",
+            "time": 915,
+            "amount": 59398821.409567885,
+            "dest_account_id": "acc_e_eur",
+            "facility_id": null
+          },
+          {
+            "action_type": "LEND",
+            "time": 1005,
+            "amount": 150000000.0,
+            "dest_account_id": null,
+            "facility_id": "lf_b"
+          }
+        ]
+      },
+      {
+        "account_id": "acc_d_inr",
+        "currency": "INR",
+        "total_shortfall": 75613784.85841751,
+        "breach_tick_count": 10,
+        "first_breach_time": 904,
+        "last_breach_time": 1080,
+        "draining_actions": [
+          {
+            "action_type": "LEND",
+            "time": 480,
+            "amount": 2000000000.0,
+            "dest_account_id": null,
+            "facility_id": "lf_d"
+          },
+          {
+            "action_type": "FX_CONVERT",
+            "time": 660,
+            "amount": 1307561378.485842,
+            "dest_account_id": "acc_a_usd",
+            "facility_id": null
+          }
+        ]
+      }
+    ],
+    "best_fitness_gen30": -4449496.731244039,
+    "best_fitness_gen40": -3174349.189840325,
+    "improvement_gen30_to_40": 1275147.5414037136,
+    "generations_since_last_improvement": 1,
+    "notes": null
+  },
+  {
+    "seed": 13,
+    "generations": 40,
+    "is_existing_baseline": false,
+    "best_fitness": -826400.6340551601,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 363093.5822906333,
+    "total_lending_income": 91255.53842273667,
+    "total_borrowing_cost": 60000.0,
+    "fx_cost": 15513.117262079613,
+    "transfer_cost": 0,
+    "idle_cash": 47571014.60761824,
+    "cash_utilization": 0.9467416384543618,
+    "liquidity_ratio": 1.2004948997108147,
+    "settlement_obligations_met": 5,
+    "number_of_rejected_actions": 1,
+    "wall_clock_seconds": 57.900542974472046,
+    "final_balance_by_account": {
+      "acc_a_usd": 99766549.2169789,
+      "acc_b_usd": 89858127.45,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 1002667875.7176182,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 72618716.45812665,
+        "breach_tick_count": 8,
+        "first_breach_time": 758,
+        "last_breach_time": 1080,
+        "draining_actions": [
+          {
+            "action_type": "REPAY",
+            "time": 960,
+            "amount": 193815630.55997106,
+            "dest_account_id": null,
+            "facility_id": "bf_b"
+          },
+          {
+            "action_type": "LEND",
+            "time": 975,
+            "amount": 133828535.7499472,
+            "dest_account_id": null,
+            "facility_id": "lf_a"
+          }
+        ]
+      }
+    ],
+    "best_fitness_gen30": -1096168.672819563,
+    "best_fitness_gen40": -826400.6340551601,
+    "improvement_gen30_to_40": 269768.03876440285,
+    "generations_since_last_improvement": 0,
+    "notes": null
+  },
+  {
+    "seed": 21,
+    "generations": 40,
+    "is_existing_baseline": false,
+    "best_fitness": -724218.1892888024,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 215308.75064153588,
+    "total_lending_income": 208195.71378057182,
+    "total_borrowing_cost": 56870.18727870744,
+    "fx_cost": 8547.41755702393,
+    "transfer_cost": 0,
+    "idle_cash": 56896744.3803055,
+    "cash_utilization": 0.9724946800280059,
+    "liquidity_ratio": 1.2311076127738774,
+    "settlement_obligations_met": 5,
+    "number_of_rejected_actions": 0,
+    "wall_clock_seconds": 62.65942192077637,
+    "final_balance_by_account": {
+      "acc_a_usd": 99556425.85076854,
+      "acc_b_usd": 97533867.93445946,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 1004317865.005846,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 43061750.12830719,
+        "breach_tick_count": 9,
+        "first_breach_time": 758,
+        "last_breach_time": 1080,
+        "draining_actions": [
+          {
+            "action_type": "LEND",
+            "time": 855,
+            "amount": 140563063.7659239,
+            "dest_account_id": null,
+            "facility_id": "lf_a"
+          },
+          {
+            "action_type": "REPAY",
+            "time": 900,
+            "amount": 69393196.69584838,
+            "dest_account_id": null,
+            "facility_id": "bf_b"
+          },
+          {
+            "action_type": "REPAY",
+            "time": 945,
+            "amount": 120508948.1456157,
+            "dest_account_id": null,
+            "facility_id": "bf_a"
+          }
+        ]
+      }
+    ],
+    "best_fitness_gen30": -922129.3029348654,
+    "best_fitness_gen40": -724218.1892888024,
+    "improvement_gen30_to_40": 197911.1136460629,
+    "generations_since_last_improvement": 4,
+    "notes": null
+  },
+  {
+    "seed": 55,
+    "generations": 40,
+    "is_existing_baseline": false,
+    "best_fitness": -1189375.2470642447,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 954882.7351484948,
+    "total_lending_income": 242214.73096734448,
+    "total_borrowing_cost": 59635.23212225857,
+    "fx_cost": 8092.919005892884,
+    "transfer_cost": 0,
+    "idle_cash": 44903138.890000015,
+    "cash_utilization": 0.9801673720901146,
+    "liquidity_ratio": 1.1961899510423861,
+    "settlement_obligations_met": 5,
+    "number_of_rejected_actions": 1,
+    "wall_clock_seconds": 57.74015974998474,
+    "final_balance_by_account": {
+      "acc_a_usd": 98044036.38713151,
+      "acc_b_usd": 89858127.45,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 998368260.6739492,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 183144198.26465517,
+        "breach_tick_count": 6,
+        "first_breach_time": 480,
+        "last_breach_time": 1080,
+        "draining_actions": [
+          {
+            "action_type": "REPAY",
+            "time": 855,
+            "amount": 46928515.53375416,
+            "dest_account_id": null,
+            "facility_id": "bf_b"
+          },
+          {
+            "action_type": "LEND",
+            "time": 915,
+            "amount": 139502926.227483,
+            "dest_account_id": null,
+            "facility_id": "lf_b"
+          },
+          {
+            "action_type": "LEND",
+            "time": 1035,
+            "amount": 126886368.13860646,
+            "dest_account_id": null,
+            "facility_id": "lf_a"
+          }
+        ]
+      },
+      {
+        "account_id": "acc_d_inr",
+        "currency": "INR",
+        "total_shortfall": 13053914.608406067,
+        "breach_tick_count": 8,
+        "first_breach_time": 941,
+        "last_breach_time": 1080,
+        "draining_actions": [
+          {
+            "action_type": "FX_CONVERT",
+            "time": 570,
+            "amount": 1348819834.3154807,
+            "dest_account_id": "acc_a_usd",
+            "facility_id": null
+          },
+          {
+            "action_type": "LEND",
+            "time": 630,
+            "amount": 1952811905.0105693,
+            "dest_account_id": null,
+            "facility_id": "lf_d"
+          },
+          {
+            "action_type": "LEND",
+            "time": 705,
+            "amount": 1155224084.3009377,
+            "dest_account_id": null,
+            "facility_id": "lf_d"
+          },
+          {
+            "action_type": "LEND",
+            "time": 1020,
+            "amount": 0.0,
+            "dest_account_id": null,
+            "facility_id": "lf_d"
+          }
+        ]
+      }
+    ],
+    "best_fitness_gen30": -1928913.8621199771,
+    "best_fitness_gen40": -1189375.2470642447,
+    "improvement_gen30_to_40": 739538.6150557324,
+    "generations_since_last_improvement": 1,
+    "notes": null
+  },
+  {
+    "seed": 89,
+    "generations": 40,
+    "is_existing_baseline": false,
+    "best_fitness": -1403899.5250332113,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 280456.1430793655,
+    "total_lending_income": 195663.74749638542,
+    "total_borrowing_cost": 56502.91377316391,
+    "fx_cost": 10934.41569459393,
+    "transfer_cost": 3084.453434922687,
+    "idle_cash": 86254312.34396268,
+    "cash_utilization": 0.9530018006634058,
+    "liquidity_ratio": 1.2215671463356108,
+    "settlement_obligations_met": 5,
+    "number_of_rejected_actions": 0,
+    "wall_clock_seconds": 57.63561940193176,
+    "final_balance_by_account": {
+      "acc_a_usd": 171515879.598332,
+      "acc_b_usd": 59693421.305630684,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 993829927.9154539,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 26474882.61005187,
+        "breach_tick_count": 2,
+        "first_breach_time": 767,
+        "last_breach_time": 780,
+        "draining_actions": [
+          {
+            "action_type": "LEND",
+            "time": 900,
+            "amount": 150000000.0,
+            "dest_account_id": null,
+            "facility_id": "lf_b"
+          },
+          {
+            "action_type": "LEND",
+            "time": 975,
+            "amount": 115246679.09664209,
+            "dest_account_id": null,
+            "facility_id": "lf_a"
+          }
+        ]
+      },
+      {
+        "account_id": "acc_d_inr",
+        "currency": "INR",
+        "total_shortfall": 49360576.67636871,
+        "breach_tick_count": 8,
+        "first_breach_time": 932,
+        "last_breach_time": 1080,
+        "draining_actions": [
+          {
+            "action_type": "FX_CONVERT",
+            "time": 510,
+            "amount": 1323250861.5700707,
+            "dest_account_id": "acc_a_usd",
+            "facility_id": null
+          },
+          {
+            "action_type": "FX_CONVERT",
+            "time": 585,
+            "amount": 499151754.1955844,
+            "dest_account_id": "acc_b_usd",
+            "facility_id": null
+          },
+          {
+            "action_type": "LEND",
+            "time": 840,
+            "amount": 1483767456.3188908,
+            "dest_account_id": null,
+            "facility_id": "lf_d"
+          }
+        ]
+      }
+    ],
+    "best_fitness_gen30": -2829267.8391469344,
+    "best_fitness_gen40": -1403899.5250332113,
+    "improvement_gen30_to_40": 1425368.314113723,
+    "generations_since_last_improvement": 0,
+    "notes": null
+  },
+  {
+    "seed": 144,
+    "generations": 40,
+    "is_existing_baseline": false,
+    "best_fitness": -2297996.4281873945,
+    "feasible": true,
+    "hard_constraint_violations": 0,
+    "threshold_penalties": 1856076.5266858297,
+    "total_lending_income": 206127.244710223,
+    "total_borrowing_cost": 38111.05730335794,
+    "fx_cost": 8699.845332827183,
+    "transfer_cost": 0,
+    "idle_cash": 54347575.411347955,
+    "cash_utilization": 0.9734305293027123,
+    "liquidity_ratio": 1.2191460318765093,
+    "settlement_obligations_met": 5,
+    "number_of_rejected_actions": 1,
+    "wall_clock_seconds": 57.64209747314453,
+    "final_balance_by_account": {
+      "acc_a_usd": 109444436.52134794,
+      "acc_b_usd": 89858127.45,
+      "acc_c_gbp": 33940665.43000001,
+      "acc_d_inr": 999144663.5024009,
+      "acc_e_eur": 16104346.010000002
+    },
+    "threshold_breaches": [
+      {
+        "account_id": "acc_a_usd",
+        "currency": "USD",
+        "total_shortfall": 368136093.94580925,
+        "breach_tick_count": 8,
+        "first_breach_time": 480,
+        "last_breach_time": 780,
+        "draining_actions": [
+          {
+            "action_type": "LEND",
+            "time": 1050,
+            "amount": 140260888.49499595,
+            "dest_account_id": null,
+            "facility_id": "lf_a"
+          },
+          {
+            "action_type": "REPAY",
+            "time": 1050,
+            "amount": 131057263.05839519,
+            "dest_account_id": null,
+            "facility_id": "bf_a"
+          }
+        ]
+      },
+      {
+        "account_id": "acc_d_inr",
+        "currency": "INR",
+        "total_shortfall": 5132018.985594749,
+        "breach_tick_count": 6,
+        "first_breach_time": 960,
+        "last_breach_time": 1080,
+        "draining_actions": [
+          {
+            "action_type": "FX_CONVERT",
+            "time": 480,
+            "amount": 1449974222.1378636,
+            "dest_account_id": "acc_a_usd",
+            "facility_id": null
+          },
+          {
+            "action_type": "LEND",
+            "time": 960,
+            "amount": 1850881114.359736,
+            "dest_account_id": null,
+            "facility_id": "lf_d"
+          },
+          {
+            "action_type": "LEND",
+            "time": 990,
+            "amount": 1785947006.7159345,
+            "dest_account_id": null,
+            "facility_id": "lf_d"
+          }
+        ]
+      }
+    ],
+    "best_fitness_gen30": -2590656.7235429264,
+    "best_fitness_gen40": -2297996.4281873945,
+    "improvement_gen30_to_40": 292660.29535553185,
+    "generations_since_last_improvement": 2,
+    "notes": null
+  }
+]
